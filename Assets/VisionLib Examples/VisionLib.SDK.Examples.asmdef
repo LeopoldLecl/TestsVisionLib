@@ -1,0 +1,19 @@
+{
+    "name": "VisionLib.SDK.Examples",
+    "rootNamespace": "",
+    "references": [
+        "GUID:c3ec89098cff0a74eacc523b3879d466",
+        "GUID:6055be8ebefd69e48b49212b09b47b2f",
+        "GUID:86e931663771b54418bb3c3d1b1ba595",
+        "GUID:7e32595bb451a9e4785cd54e04c7e9bc"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
