@@ -6,8 +6,11 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
-    guid: 99c9720ab356a0642a771bea13969a05
+    path: Assets/VisionLib Examples/PosterTracking/Scenes/PosterTracking.unity
+    guid: 84cb59679ebbde143a3dba0d40eafd14
   m_configObjects:
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: 02e4a1af51cf24b4eb17485ea2ef3a31, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 4fcf379b712662b4698de15c4836f8fb, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: f03ec046f5bf79143ac707344a9f3865, type: 2}
   m_UseUCBPForAssetBundles: 0
